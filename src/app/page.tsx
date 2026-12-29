@@ -211,6 +211,10 @@ export default async function LandingPage() {
         <p className="text-[11px] text-[var(--muted)] mt-6 text-center">
           TradeLedger AI is a journaling and analytics tool. It does not place orders and is not
           financial advice. Market data may be delayed or simulated.
+          {" · "}
+          <Link href="/privacy" className="text-[#a5b4fc] hover:underline">
+            Privacy Policy
+          </Link>
         </p>
       </section>
     </div>

@@ -1,5 +1,8 @@
 import AppShell from "@/components/AppShell";
+import AccountDangerZone from "@/components/AccountDangerZone";
+import InstallAppCard from "@/components/InstallAppCard";
 import Mt5Panel from "@/components/Mt5Panel";
+import Link from "next/link";
 import { Card, SectionHeader, StatCard } from "@/components/ui";
 import { requireUser } from "@/lib/auth";
 import { computeStats } from "@/lib/stats";
@@ -97,6 +100,18 @@ export default async function SettingsPage() {
           factor {stats.profitFactor === null ? "—" : num(stats.profitFactor, 2)}
         </div>
       </Card>
+
+      <InstallAppCard />
+
+      <div className="text-[11.5px] text-[var(--muted)] mt-4 flex flex-wrap items-center gap-3">
+        <Link href="/privacy" className="text-[#a5b4fc] hover:underline">
+          Privacy Policy
+        </Link>
+        <span>·</span>
+        <span>Traderledger is a journaling tool and does not provide investment advice.</span>
+      </div>
+
+      <AccountDangerZone />
     </AppShell>
   );
 }

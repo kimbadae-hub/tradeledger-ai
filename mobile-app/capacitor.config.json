@@ -1,0 +1,21 @@
+{
+  "appId": "com.traderledger.app",
+  "appName": "Traderledger",
+  "webDir": "shell",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#05070d",
+  "server": {
+    "url": "https://tradeledger-ai-five.vercel.app",
+    "cleartext": false
+  },
+  "ios": {
+    "backgroundColor": "#05070d",
+    "contentInset": "always",
+    "allowsLinkPreview": false,
+    "scrollEnabled": true
+  },
+  "android": {
+    "backgroundColor": "#05070d",
+    "allowMixedContent": false
+  }
+}
