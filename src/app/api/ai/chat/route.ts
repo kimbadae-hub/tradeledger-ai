@@ -6,7 +6,9 @@ import { buildLocalReply, callOpenAI, type AiContext } from "@/lib/ai";
 import { computeStats } from "@/lib/stats";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+// Keep within Vercel Hobby function limits; the local parsing engine is the
+// primary path, so a slow cloud model call degrades gracefully.
+export const maxDuration = 10;
 
 export async function POST(req: Request) {
   const user = await getCurrentUser();

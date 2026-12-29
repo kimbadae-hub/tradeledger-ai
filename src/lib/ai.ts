@@ -512,7 +512,7 @@ export async function callOpenAI(
           ...messages.slice(-10),
         ],
       }),
-      signal: AbortSignal.timeout(30_000),
+      signal: AbortSignal.timeout(8_000),
     });
     if (!res.ok) return null;
     const json = (await res.json()) as {
