@@ -114,6 +114,9 @@ export default async function LandingPage() {
             <Link href="/charts" className="btn">
               See live charts
             </Link>
+            <a href="/guides/traderledger-guide.mp4" target="_blank" rel="noreferrer" className="btn">
+              🎬 Watch 2-min guide
+            </a>
             <Link href="#install-app" className="btn btn-sm sm:text-xs">
               📱 Get the app (Android &amp; iPhone)
             </Link>
