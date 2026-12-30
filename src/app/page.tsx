@@ -1,4 +1,5 @@
 import Link from "next/link";
+import InstallAppCard from "@/components/InstallAppCard";
 import { getCurrentUser } from "@/lib/auth";
 import { marketOverview } from "@/lib/market";
 import { EquityCurve } from "@/components/charts";
@@ -113,6 +114,9 @@ export default async function LandingPage() {
             <Link href="/charts" className="btn">
               See live charts
             </Link>
+            <Link href="#install-app" className="btn btn-sm sm:text-xs">
+              📱 Get the app (Android &amp; iPhone)
+            </Link>
           </div>
           <div className="mt-8 grid grid-cols-3 gap-3 max-w-md">
             {[
@@ -193,6 +197,32 @@ export default async function LandingPage() {
               <p className="text-[12px] text-[var(--muted)] mt-1.5 leading-relaxed">{f.body}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section id="install-app" className="max-w-6xl mx-auto px-5 pb-6">
+        <div className="grid sm:grid-cols-2 gap-3">
+          <div className="card p-4">
+            <div className="text-[13px] font-semibold text-white flex items-center gap-2">
+              🤖 Android users — free install today
+            </div>
+            <p className="text-[11.5px] text-[var(--muted)] mt-1.5 leading-relaxed">
+              Works on every Android phone with Chrome. Open this site, tap <strong className="text-white">⋮ menu → Install app</strong> (or
+              use the button on the right), and Traderledger lands on your home screen and app drawer with its own icon!
+            </p>
+          </div>
+          <div className="card p-4">
+            <div className="text-[13px] font-semibold text-white flex items-center gap-2">
+              🍎 iPhone users — free install today
+            </div>
+            <p className="text-[11.5px] text-[var(--muted)] mt-1.5 leading-relaxed">
+              Open this site in <strong className="text-white">Safari</strong>, tap <strong className="text-white">Share</strong> (square with arrow up) →{" "}
+              <strong className="text-white">Add to Home Screen</strong>. Works full screen with zero App Store download needed.
+            </p>
+          </div>
+        </div>
+        <div className="[&>div]:mt-3">
+          <InstallAppCard />
         </div>
       </section>
 

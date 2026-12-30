@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "Traderledger",
     description:
       "Track your trading journey: journal trades and lot size, measure P&L and R-multiples, sync MT5, follow live charts, set daily price alerts and learn with your AI coach.",
-    start_url: "/dashboard",
+    start_url: "/",
     scope: "/",
     display: "standalone",
     orientation: "portrait",
