@@ -1,5 +1,6 @@
 import Link from "next/link";
 import InstallAppCard from "@/components/InstallAppCard";
+import VideoSection from "@/components/VideoSection";
 import { getCurrentUser } from "@/lib/auth";
 import { marketOverview } from "@/lib/market";
 import { EquityCurve } from "@/components/charts";
@@ -114,7 +115,7 @@ export default async function LandingPage() {
             <Link href="/charts" className="btn">
               See live charts
             </Link>
-            <a href="/guides/traderledger-guide.mp4" target="_blank" rel="noreferrer" className="btn">
+            <a href="#video" className="btn">
               🎬 Watch 2-min guide
             </a>
             <Link href="#install-app" className="btn btn-sm sm:text-xs">
@@ -203,38 +204,7 @@ export default async function LandingPage() {
         </div>
       </section>
 
-      <section id="video-guide" className="max-w-4xl mx-auto px-5 pb-8">
-        <div className="card-strong p-4 sm:p-6">
-          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div>
-              <div className="text-[10px] uppercase tracking-[0.14em] text-[#22d3ee] font-bold">
-                Video walkthrough · 1 min 48 sec
-              </div>
-              <h2 className="text-[18px] font-bold text-white mt-0.5">How to use Traderledger</h2>
-            </div>
-            <span className="chip chip-up">🤖 Android &amp; 🍎 iPhone</span>
-          </div>
-          <video
-            controls
-            playsInline
-            preload="metadata"
-            poster="/guides/traderledger-guide-thumbnail.jpg"
-            className="w-full rounded-xl bg-black overflow-hidden"
-            style={{ aspectRatio: "16/9" }}
-          >
-            <source src="/guides/traderledger-guide.mp4" type="video/mp4" />
-            Your browser does not support HTML video.
-          </video>
-          <div className="flex flex-wrap items-center justify-between gap-2 mt-3">
-            <p className="text-[11px] text-[var(--muted)]">
-              Sign up → log trades → AI coach → live charts → alerts → install on your phone.
-            </p>
-            <a href="/guides/traderledger-guide.mp4" download className="btn btn-sm">
-              ⬇ Download video
-            </a>
-          </div>
-        </div>
-      </section>
+      <VideoSection />
 
       <section id="install-app" className="max-w-6xl mx-auto px-5 pb-6">
         <div className="grid sm:grid-cols-2 gap-3">
