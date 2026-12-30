@@ -2,6 +2,8 @@ import Link from "next/link";
 import { getCurrentUser } from "@/lib/auth";
 import { marketOverview } from "@/lib/market";
 import { EquityCurve } from "@/components/charts";
+import VideoSection from "@/components/VideoSection";
+import { YOUTUBE_VIDEO_ID } from "@/lib/site";
 import type { EquityPoint } from "@/lib/stats";
 
 export const dynamic = "force-dynamic";
@@ -113,6 +115,11 @@ export default async function LandingPage() {
             <Link href="/charts" className="btn">
               See live charts
             </Link>
+            {YOUTUBE_VIDEO_ID ? (
+              <a href="#video" className="btn">
+                ▶ Watch how it works
+              </a>
+            ) : null}
           </div>
           <div className="mt-8 grid grid-cols-3 gap-3 max-w-md">
             {[
@@ -195,6 +202,8 @@ export default async function LandingPage() {
           ))}
         </div>
       </section>
+
+      <VideoSection />
 
       <section className="max-w-6xl mx-auto px-5 pb-16">
         <div className="card-strong p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
